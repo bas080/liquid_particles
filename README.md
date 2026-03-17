@@ -1,3 +1,3 @@
-# water_particles
+# liquid_particles
 
-Pretty particles for the flowing water only.
+Pretty particles for the flowing liquid only.
